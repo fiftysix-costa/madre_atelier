@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"/c/Users/pedro/.claude/projects/C--Users-pedro-OneDrive-Documentos-OrderUp-Clientes-Madre-Atelier-Site-Final/memory/\" 2>/dev/null || echo \"SEM MEMORIA\")",
+      "Read(//c/Users/pedro/OneDrive/Documentos/OrderUp/Clientes/Madre Atelier//**)",
+      "Bash(npm --version)",
+      "Bash(npx --yes create-next-app@latest . --ts --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --yes)",
+      "Read(//c/Users/pedro/AppData/Local/Temp/claude/C--Users-pedro-OneDrive-Documentos-OrderUp-Clientes-Madre-Atelier-Site-Final/5a1e0490-e873-459f-bd1f-cebf53aaa9a0/scratchpad/**)",
+      "Bash(rm -rf madre-atelier)",
+      "Bash(npx --yes create-next-app@latest madre-atelier --ts --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --yes)",
+      "PowerShell($src = \"C:\\\\Users\\\\pedro\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-pedro-OneDrive-Documentos-OrderUp-Clientes-Madre-Atelier-Site-Final\\\\5a1e0490-e873-459f-bd1f-cebf53aaa9a0\\\\scratchpad\\\\madre-atelier\"; $dst = \"C:\\\\Users\\\\pedro\\\\OneDrive\\\\Documentos\\\\OrderUp\\\\Clientes\\\\Madre Atelier\\\\Site-Final\"; robocopy $src $dst /E /MOVE /XD \".next\" \".git\" /NFL /NDL /NJH /NJS /NP | Out-Null; if \\($LASTEXITCODE -lt 8\\) { \"OK robocopy exit=$LASTEXITCODE\" } else { \"FALHOU exit=$LASTEXITCODE\" })",
+      "Bash(rm -f public/file.svg public/globe.svg public/next.svg public/vercel.svg public/window.svg AGENTS.md CLAUDE.md README.md)",
+      "Bash(mkdir -p public/brand public/images/editorial public/images/products)",
+      "Bash(cp \"../LOGOMADRE.png\" public/brand/logo-madre.png)",
+      "Bash(cp \"../CAPA-SITE.png\" public/images/editorial/capa-desktop.png)",
+      "Bash(cp \"../CAPA-SITEMOBILE.png\" public/images/editorial/capa-mobile.png)",
+      "Bash(node -e ' *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"try{const s=require\\('sharp'\\);console.log\\('sharp OK', s.versions?.vips||''\\)}catch\\(e\\){console.log\\('sharp AUSENTE:', e.code\\)}\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(npx eslint *)",
+      "Bash(mkdir -p \"/c/Users/pedro/OneDrive/Documentos/OrderUp/Clientes/Madre Atelier/Banners\" && ls -la \"/c/Users/pedro/OneDrive/Documentos/OrderUp/Clientes/Madre Atelier/\")",
+      "Bash(mv public/LOGO_MADRE_HORIZONTAL_PRETO.png public/brand/logo-horizontal-preto.png)",
+      "Bash(mv public/LOGO_MADRE_HORIZONTAL_BRANCO.png public/brand/logo-horizontal-branco.png)",
+      "Bash(rm -f public/brand/logo-madre.png)",
+      "WebFetch(domain:tiendanube.github.io)",
+      "Bash(rm -f src/hooks/use-cart.ts src/components/layout/mini-cart.tsx src/components/commerce/add-to-cart-button.tsx)",
+      "Bash(rm -rf \"src/app/\\(loja\\)/carrinho\" \"src/app/\\(loja\\)/checkout\")",
+      "Bash(nslookup teste-inexistente-xyz.madreatelier.com 8.8.8.8)",
+      "Bash(nslookup -type=A mail.madreatelier.com 8.8.8.8)",
+      "Bash(nslookup -type=CNAME mail.madreatelier.com 8.8.8.8)",
+      "Bash(nslookup -type=TXT madreatelier.com 8.8.8.8)"
+    ]
+  }
+}
