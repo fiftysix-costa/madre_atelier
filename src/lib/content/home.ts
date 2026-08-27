@@ -1,4 +1,3 @@
-import { siteConfig } from "@/config/site";
 import { producaoEntrega, trocaDevolucao } from "./policies";
 import type { HomeBlock } from "./types";
 
@@ -7,14 +6,14 @@ export const homeBlocks: HomeBlock[] = [
     type: "banner",
     id: "hero",
     image: {
-      url: "/images/editorial/hero-desktop.webp",
-      alt: "Editorial Madre Atelier — camisa cropped preta de mangas amplas com amarração frontal em ilhoses, sobre saia azul",
+      url: "/images/editorial/hero-desktop.png",
+      alt: "Editorial Madre Atelier — jaqueta azul",
       width: 2400,
       height: 1500,
     },
     mobileImage: {
-      url: "/images/editorial/hero-mobile.webp",
-      alt: "Editorial Madre Atelier — camisa cropped preta de mangas amplas com amarração frontal em ilhoses, sobre saia azul",
+      url: "/images/editorial/hero-mobile.png",
+      alt: "Editorial Madre Atelier — jaqueta azul",
       width: 1200,
       height: 1600,
     },
@@ -29,8 +28,8 @@ export const homeBlocks: HomeBlock[] = [
     type: "announcement",
     id: "vantagens",
     items: [
-      `Parcele em até ${siteConfig.commerce.maxInstallments}x`,
-      "Envio para todo o Brasil",
+      "Parcele em até 3x sem juros ou 5% off no Pix",
+      "Frete grátis para PR, SP e SC",
     ],
   },
   {
